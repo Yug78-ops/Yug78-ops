@@ -11,6 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-yugadhikari.com.np-5cf2b4?style=flat-square&logo=vercel&logoColor=white)](https://yugadhikari.com.np/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yug--adhikari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yug-adhikari/)
 [![Email](https://img.shields.io/badge/Email-adhikariyug2006@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adhikariyug2006@gmail.com)
+[![SadServers Level](https://img.shields.io/badge/SadServers-Beginner-00838F?style=plastic&labelColor=FFC400&logo=docker&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
 
 </div>
 
@@ -30,7 +31,6 @@ backups.
 - 🖥️ Hands-on with Rocky Linux, Ubuntu, Arch, and Windows Server 2022
 - ☁️ Building toward cloud + automation: AWS, Terraform, Ansible
 - 🌐 Live portfolio: **[yugadhikari.com.np](https://yugadhikari.com.np/)**
-- [![SadServers Level](https://img.shields.io/badge/SadServers-Beginner-00838F?style=plastic&labelColor=FFC400&logo=docker&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
 
 ---
 
