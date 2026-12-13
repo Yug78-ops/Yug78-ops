@@ -30,6 +30,7 @@ backups.
 - 🖥️ Hands-on with Rocky Linux, Ubuntu, Arch, and Windows Server 2022
 - ☁️ Building toward cloud + automation: AWS, Terraform, Ansible
 - 🌐 Live portfolio: **[yugadhikari.com.np](https://yugadhikari.com.np/)**
+- [![SadServers Level](https://img.shields.io/badge/SadServers-Beginner-00838F?style=plastic&labelColor=FFC400&logo=docker&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
 
 ---
 
